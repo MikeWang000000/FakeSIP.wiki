@@ -2,7 +2,7 @@
 
 FakeSIP 可以将你的所有 UDP 流量伪装为 SIP 等协议以规避深度包检测 (DPI)，是一个基于 nftables / iptables 与 Netfilter Queue (NFQUEUE) 的网络工具。
 
-- 双方 TCP 通信时，您仅需在其中一端运行 FakeSIP。
+- 双方 UDP 通信时，您仅需在其中一端运行 FakeSIP。
 - 用于伪装的 UDP 报文会在传输的路途中被丢弃。
 - FakeSIP 不是网络隧道，它仅在 UDP 通信前期工作。
 
